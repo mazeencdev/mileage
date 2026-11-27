@@ -1,0 +1,4 @@
+# Build output
+Mileage.app/
+tools/build/
+.DS_Store

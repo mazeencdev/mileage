@@ -1,0 +1,11 @@
+{
+  "intro":    "This is Mileage. A personal finance app for the Mac, built to answer two questions: where is my money going, and what can I actually afford?",
+  "overview": "The overview shows exactly what's left to spend this week, how fast you're spending it, and simple insights about your month.",
+  "expenses": "Adding an expense takes seconds. Or connect your bank, and every purchase comes in automatically, sorted into categories, with bills and transfers left out so nothing is counted twice.",
+  "weekly":   "Weekly budgets split your spending money across categories. One click suggests a split, based on how you actually spend.",
+  "bank":     "Bank sync is read-only, through SimpleFIN. Mileage never sees your bank password, and the connection key stays in your Mac's keychain.",
+  "income":   "Paychecks are detected from your deposits, so your take-home pay and pay schedule are always up to date.",
+  "car":      "And this is why I built it. The second car planner shows the real monthly cost, loan, insurance, gas and upkeep, and tells you plainly whether it fits. Lower the price, shorten the loan, and watch the answer change.",
+  "finale":   "There's also a menu bar item and a desktop widget, so your budget is always one glance away.",
+  "outro":    "Mileage. Every dollar, further."
+}
